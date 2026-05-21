@@ -8,7 +8,7 @@ A reference guide for consumer product teams building apps in India and beyond.
 
 ## What this is
 
-30 UX patterns, principles, and anti-patterns — each grounded in real product decisions made at companies like Blinkit, Zepto, Swiggy, CRED, Country Delight, Netflix, Booking.com, Amazon, and Duolingo.
+30 UX patterns, principles, and anti-patterns - each grounded in real product decisions made at companies like Blinkit, Zepto, Swiggy, CRED, Country Delight, Netflix, Booking.com, Amazon, and Duolingo.
 
 Every guideline follows the same structure: the psychological mechanism behind it, a visual do/don't comparison, and a real-world example of it in production.
 
@@ -62,7 +62,7 @@ Every guideline follows the same structure: the psychological mechanism behind i
 ## Principles behind the patterns
 
 - Every pattern is tied to a named psychological mechanism (loss aversion, variable reward, cognitive load, etc.)
-- Examples are drawn from real Indian and global apps — not hypothetical flows
+- Examples are drawn from real Indian and global apps - not hypothetical flows
 - The A/B testing section covers the full experimentation framework: hypothesis structure, metrics hierarchy, false-positive traps, and the ship/iterate/kill decision framework
 - The dark patterns section documents what not to do, with equal rigour
 
